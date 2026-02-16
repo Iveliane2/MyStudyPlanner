@@ -1,0 +1,8 @@
+/* Styles pour le dashboard */
+.dashboard {
+  padding: 24px;
+}
+.dashboard h1 { margin-bottom: 16px; }
+.task-list { display:flex; flex-direction:column; gap:10px; }
+.task-item { padding:12px; border-radius:6px; background:#fff; box-shadow:0 4px 12px rgba(0,0,0,0.04); }
+.task-item small { color:#666; }
